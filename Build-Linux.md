@@ -1,0 +1,47 @@
+# Building xmoto for Linux
+
+```bash
+# clone the repo
+git clone https://github.com/xmoto/xmoto
+cd xmoto
+
+# build it
+mkdir build && cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make # -j<n> where <n> is the number of threads to use
+
+# install
+make install
+```
+
+## Dependencies
+### Arch Linux
+```bash
+cmake curl gettext libjpeg libpng libxml2 sqlite zlib sdl sdl_mixer sdl_net sdl_ttf libgl
+# Optional:
+xz bzip2 libxdg-basedir ode
+```
+
+### Fedora
+```bash
+cmake curl zlib sqlite libjpeg-turbo libxml2
+libcurl-devel zlib-devel sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel
+SDL SDL_mixer SDL_net SDL_ttf SDL-devel SDL_mixer-devel SDL_net-devel SDL_ttf-devel
+```
+
+
+### Debian
+```bash
+cmake curl libsqlite3-0 zlib libjpeg62-turbo libpng16-16 libxml2 gettext 
+libsdl1.2debian libsdl-mixer1.2 libsdl-net1.2 libsdl-ttf2.0-0
+
+libcurl4-openssl-dev libsqlite3-dev zlib1g-dev libjpeg-dev
+libpng-dev libxml2-dev libgl1-mesa-dev
+libsdl1.2-dev libsdl-mixer1.2-dev libsdl-net1.2-dev libsdl-ttf2.0-dev
+
+# Optional:
+libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev
+```
+
+
+
