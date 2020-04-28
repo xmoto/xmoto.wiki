@@ -1,4 +1,4 @@
-# Building xmoto for Linux
+# Building xmoto on Linux
 
 ```bash
 # clone the repo
