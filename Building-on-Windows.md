@@ -26,5 +26,58 @@ mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release -G 'MSYS Makefiles' ..
 make -j"$(nproc)"
 make install
+
+# optional: Build an NSIS installer (or zip package)
+cpack -G NSIS # (or ZIP)
 ```
 
+
+# Cross-compiling from Linux with MXE
+
+__This section covers cross-compiling xmoto for Windows with [MXE](https://mxe.cc/) from Linux__
+
+_Note: Only 32-bit is covered here; if you want to try building a 64-bit version,
+substitute i686 with x86_64._\
+_Also, static builds are NOT supported! Do not expect it to build_
+
+**Pre-requisites:**
+Install MXE [(guide)](https://mxe.cc/#tutorial)\
+Make sure to have MXE in your PATH
+
+Before starting the process, make sure to choose the desired target(s).\
+As per MXE's [instructions](https://mxe.cc/#tutorial-3), you can specify MXE_TARGETS in MXE's ``settings.mk`` file:
+```make
+MXE_TARGETS := i686-w64-mingw32.shared
+```
+or pass it in when running ``make``:
+```bash
+make MXE_TARGETS='i686-w64-mingw32.shared' ...
+```
+
+## 1. Build the required tools and xmoto's dependencies:
+```bash
+make -j"$(nproc)" cc curl jpeg libpng zlib libxml2 sqlite gettext smpeg2 sdl sdl_mixer sdl_net sdl_ttf
+# optional: lzma bzip2 
+# for building an NSIS installer: nsis 
+```
+This may take a pretty long time depending on your machine.
+
+
+## 2. Clone the repo
+```bash
+git clone https://github.com/xmoto/xmoto
+cd xmoto
+```
+
+## 3. Build & install
+```bash
+mkdir build && cd build
+# NOTE: be sure to specify an install prefix, otherwise
+# everything will be installed # under your MXE's target folder
+i686-w64-mingw32.shared-cmake -DCMAKE_INSTALL_PREFIX=/some/path -DCMAKE_BUILD_TYPE=Release ..
+make -j"$(nproc)"
+make install
+
+# optional: Build an NSIS installer (or zip package)
+i686-w64-mingw32.shared-cpack -G NSIS # (or ZIP)
+```
