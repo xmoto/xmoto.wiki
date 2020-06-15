@@ -1,5 +1,3 @@
-# Building xmoto on macOS
-
 ### Install dependencies with [Homebrew](https://brew.sh/)
 ```bash
 brew install cmake \
