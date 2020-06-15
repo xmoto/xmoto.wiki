@@ -1,5 +1,3 @@
-# Building xmoto on Linux
-
 ```bash
 # clone the repo
 git clone https://github.com/xmoto/xmoto
