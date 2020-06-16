@@ -1,10 +1,10 @@
 ### Install dependencies with [Homebrew](https://brew.sh/)
 ```bash
 brew install cmake \
-    jpeg libpng gettext sdl sdl_mixer sdl_net sdl_ttf \
-    bzip2 curl libxml2 xz zlib
+    jpeg libpng gettext curl libxml2 \
+    sdl sdl_mixer sdl_net sdl_ttf \
 # optional
-brew install libxdg-basedir ode lua
+brew install bzip2 libxdg-basedir ode lua zlib
 ```
 
 ### Clone & build
