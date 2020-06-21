@@ -75,6 +75,10 @@ mkdir build && cd build
 # NOTE: be sure to specify an install prefix, otherwise
 # everything will be installed # under your MXE's target folder
 i686-w64-mingw32.shared-cmake -DCMAKE_INSTALL_PREFIX=/some/path -DCMAKE_BUILD_TYPE=Release ..
+# Note: If you do not have xmoto installed on your host system,
+# you can use wine to run the game (required to generate xmoto.bin):
+# https://github.com/xmoto/xmoto/blob/42163566f988402bee980bfe55d776652f447ea5/bin/CMakeLists.txt#L8
+# https://github.com/xmoto/xmoto/blob/42163566f988402bee980bfe55d776652f447ea5/.travis/linux-mxe/build.sh#L34
 make -j"$(nproc)"
 make install
 
