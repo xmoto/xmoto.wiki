@@ -51,7 +51,7 @@ zlib1g libpng16-16 libglu1-mesa curl libxml2
 libsdl1.2debian libsdl-mixer1.2-dev libsdl-ttf2.0-0 libsdl-net1.2
 libgl1-mesa-glx / libgl1-mesa-dri
 
-libsqlite3-dev libjpeg-dev liblua5.1-0-dev
+libsqlite3-dev libjpeg62-dev liblua5.1-0-dev
 zlib1g-dev libpng-dev libglu1-mesa-dev libcurl4-openssl-dev libxml2-dev
 libsdl1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsdl-net1.2-dev
 libgl1-mesa-dev
