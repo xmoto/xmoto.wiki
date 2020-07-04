@@ -43,3 +43,19 @@ libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev
 
 
 
+### Ubuntu 18.04
+```bash
+cmake
+libsqlite3-0 libjpeg62 libbz2-1.0 liblua5.1-0
+zlib1g libpng16-16 libglu1-mesa curl libxml2 
+libsdl1.2debian libsdl-mixer1.2-dev libsdl-ttf2.0-0 libsdl-net1.2
+libgl1-mesa-glx / libgl1-mesa-dri
+
+libsqlite3-dev libjpeg-dev liblua5.1-0-dev
+zlib1g-dev libpng-dev libglu1-mesa-dev libcurl4-openssl-dev libxml2-dev
+libsdl1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsdl-net1.2-dev
+libgl1-mesa-dev
+
+# Optional:
+libxdg-basedir1 libxdg-basedir-dev libbz2-1.0 libbz2-dev liblzma5 liblzma-dev
+```
