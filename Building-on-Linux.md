@@ -30,7 +30,7 @@ SDL SDL_mixer SDL_net SDL_ttf SDL-devel SDL_mixer-devel SDL_net-devel SDL_ttf-de
 
 ### Debian
 ```bash
-cmake curl libsqlite3-0 zlib libjpeg62-turbo libpng16-16 libxml2 gettext
+cmake libcurl4 libsqlite3-0 zlib libjpeg62-turbo libpng16-16 libxml2 gettext
 libsdl1.2debian libsdl-mixer1.2 libsdl-net1.2 libsdl-ttf2.0-0
 
 libcurl4-openssl-dev libsqlite3-dev zlib1g-dev libjpeg-dev
