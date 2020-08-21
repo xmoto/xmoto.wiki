@@ -38,7 +38,7 @@ libpng-dev libxml2-dev libgl1-mesa-dev
 libsdl1.2-dev libsdl-mixer1.2-dev libsdl-net1.2-dev libsdl-ttf2.0-dev
 
 # Optional:
-libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev
+libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev ode libode-dev
 ```
 
 
@@ -57,5 +57,5 @@ libsdl1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsdl-net1.2-dev
 libgl1-mesa-dev
 
 # Optional:
-libxdg-basedir1 libxdg-basedir-dev libbz2-1.0 libbz2-dev liblzma5 liblzma-dev
+libxdg-basedir1 libxdg-basedir-dev libbz2-1.0 libbz2-dev liblzma5 liblzma-dev ode libode-dev
 ```
