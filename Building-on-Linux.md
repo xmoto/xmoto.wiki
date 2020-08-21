@@ -49,7 +49,7 @@ cmake
 libsqlite3-0 libjpeg62 liblua5.3-0
 zlib1g libpng16-16 libglu1-mesa libcurl4 libxml2
 libsdl1.2debian libsdl-mixer1.2 libsdl-ttf2.0-0 libsdl-net1.2
-libgl1-mesa-glx / libgl1-mesa-dri
+libgl1-mesa-glx # or libgl1-mesa-dri
 
 libsqlite3-dev libjpeg62-dev liblua5.3-dev
 zlib1g-dev libpng-dev libglu1-mesa-dev libcurl4-openssl-dev libxml2-dev
