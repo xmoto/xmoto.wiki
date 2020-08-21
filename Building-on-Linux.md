@@ -30,7 +30,7 @@ SDL SDL_mixer SDL_net SDL_ttf SDL-devel SDL_mixer-devel SDL_net-devel SDL_ttf-de
 
 ### Debian
 ```bash
-cmake curl libsqlite3-0 zlib libjpeg62-turbo libpng16-16 libxml2 gettext 
+cmake curl libsqlite3-0 zlib libjpeg62-turbo libpng16-16 libxml2 gettext
 libsdl1.2debian libsdl-mixer1.2 libsdl-net1.2 libsdl-ttf2.0-0
 
 libcurl4-openssl-dev libsqlite3-dev zlib1g-dev libjpeg-dev
@@ -43,15 +43,15 @@ libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev
 
 
 
-### Ubuntu 18.04
+### Ubuntu 18.04 & 20.04
 ```bash
 cmake
-libsqlite3-0 libjpeg62 libbz2-1.0 liblua5.1-0
-zlib1g libpng16-16 libglu1-mesa curl libxml2 
-libsdl1.2debian libsdl-mixer1.2-dev libsdl-ttf2.0-0 libsdl-net1.2
+libsqlite3-0 libjpeg62 liblua5.3-0
+zlib1g libpng16-16 libglu1-mesa libcurl4 libxml2
+libsdl1.2debian libsdl-mixer1.2 libsdl-ttf2.0-0 libsdl-net1.2
 libgl1-mesa-glx / libgl1-mesa-dri
 
-libsqlite3-dev libjpeg62-dev liblua5.1-0-dev
+libsqlite3-dev libjpeg62-dev liblua5.3-dev
 zlib1g-dev libpng-dev libglu1-mesa-dev libcurl4-openssl-dev libxml2-dev
 libsdl1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsdl-net1.2-dev
 libgl1-mesa-dev
