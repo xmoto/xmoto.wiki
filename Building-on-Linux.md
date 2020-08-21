@@ -47,7 +47,7 @@ libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev
 ```bash
 cmake
 libsqlite3-0 libjpeg62 liblua5.3-0
-zlib1g libpng16-16 libglu1-mesa libcurl4 libxml2
+zlib1g libpng16-16 libglu1-mesa libcurl4 libxml2 gettext
 libsdl1.2debian libsdl-mixer1.2 libsdl-ttf2.0-0 libsdl-net1.2
 libgl1-mesa-glx # or libgl1-mesa-dri
 
