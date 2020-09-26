@@ -5,6 +5,8 @@ __This section covers building xmoto on Windows with [MSYS2](https://www.msys2.o
 _Note: Only 32-bit is covered here; if you want to try building a 64-bit version,
 substitute i686 with x86_64_
 
+After installing MSYS2, launch `MSYS2 MinGW 32-bit` (or `64-bit` if you're building a 64-bit binary)
+
 ## 1. Install required tools and dependencies
 ```bash
 # update the package list & all installed packages
