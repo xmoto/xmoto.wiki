@@ -43,7 +43,7 @@ libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev ode libo
 
 
 
-### Ubuntu 18.04 & 20.04
+### Ubuntu
 ```bash
 cmake
 libsqlite3-0 libjpeg62 liblua5.3-0
