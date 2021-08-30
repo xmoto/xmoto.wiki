@@ -47,7 +47,7 @@ Install MXE [(guide)](https://mxe.cc/#tutorial)\
 Make sure to have MXE in your PATH
 
 Before starting the process, make sure to choose the desired target(s).\
-As per MXE's [instructions](https://mxe.cc/#tutorial-3), you can specify MXE_TARGETS in MXE's ``settings.mk`` file:
+As per MXE's [instructions](https://mxe.cc/#tutorial-3), you can specify `MXE_TARGETS` in MXE's ``settings.mk`` file:
 ```make
 MXE_TARGETS := i686-w64-mingw32.shared
 ```
