@@ -7,22 +7,30 @@ brew install cmake \
 brew install bzip2 libxdg-basedir ode lua zlib
 ```
 
-### Clone & build
+### Clone
 ```bash
 git clone https://github.com/xmoto/xmoto
 cd xmoto
 
 mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
-make -j$(sysctl -n hw.ncpu)
 ```
 
-### If you wish to create an app Bundle
-**Note: You may need to run ``cpack`` as root on recent macOS versions, or it will fail due to dylib permissions**
-```bash
+### Build (application bundle, recommended)
+```bash 
+cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_MACOS_BUNDLE=ON ..
+make -j$(sysctl -n hw.ncpu)
+
+# Note that you may need to run this as root on recent
+# macOS versions because of .dylib permissions
 cpack -G DragNDrop
 ```
 
+### Build (system-wide installation)
+```bash 
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make -j$(sysctl -n hw.ncpu)
+make install
+```
 
 ## Cross-compilation
 Cross-compiling on Linux with [osxcross](https://github.com/tpoechtrager/osxcross) should work,
