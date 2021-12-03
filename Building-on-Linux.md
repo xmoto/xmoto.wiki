@@ -23,7 +23,7 @@ xz bzip2 libxdg-basedir ode
 ### Fedora
 ```bash
 cmake curl zlib sqlite libjpeg-turbo libpng libxml2
-libcurl-devel zlib-devel sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel
+libcurl-devel zlib-devel sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel mesa-libGLU-devel
 SDL SDL_mixer SDL_net SDL_ttf SDL-devel SDL_mixer-devel SDL_net-devel SDL_ttf-devel
 ```
 
