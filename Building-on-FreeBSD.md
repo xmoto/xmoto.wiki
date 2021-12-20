@@ -1,12 +1,12 @@
 ### Install dependencies
 
 ```bash
-sudo pkg install \
+doas pkg install \
     cmake curl gettext jpeg png libxml2 sqlite3
     sdl sdl_mixer sdl_ttf sdl_net mesa-libs libGLU
 
 # optional
-sudo pkg install bzip2 lzma libxdg-basedir ode lua53 # or lua51
+doas pkg install bzip2 lzma libxdg-basedir ode lua53 # or lua51
 ```
 
 
