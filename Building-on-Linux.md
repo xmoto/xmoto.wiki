@@ -2,7 +2,7 @@
 As of now, it is not recommended to build using your distribution's `ode`, as newer versions tend to break the game's physics.
 To ensure a build with the good version that is included in the repository, pass this flag to `cmake`:
 ```bash
-cmake -DPREFER_SYSTEM_ODE=ON ...
+cmake -DPREFER_SYSTEM_ODE=OFF ...
 ```
 
 ## Instructions
