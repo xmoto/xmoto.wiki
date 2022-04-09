@@ -20,12 +20,10 @@ cd xmoto
 
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..
-make # -j<n> where <n> is the number of threads to use
+make -j"$(nproc)" # or -jN where N is the number of threads to use
 
 # Install
 make install
-
-
 ```
 
 
