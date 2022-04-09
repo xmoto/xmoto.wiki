@@ -15,7 +15,7 @@ make install
 ## Dependencies
 ### Arch Linux
 ```bash
-cmake curl gettext libjpeg libpng libxml2 sqlite zlib sdl sdl_mixer sdl_net sdl_ttf libgl
+cmake curl gettext libjpeg libpng libxml2 sqlite zlib sdl sdl_mixer sdl_net sdl_ttf libgl glu
 # Optional:
 xz bzip2 libxdg-basedir ode
 ```
