@@ -27,25 +27,23 @@ make install
 ```
 
 
-
-
-
 ## Dependencies
 If these appear out of date, please open an [issue](../../issues)
 
 ### Arch Linux
 ```bash
-sudo pacman -S cmake curl gettext libjpeg libpng libxml2 sqlite zlib sdl sdl_mixer sdl_net sdl_ttf libgl glu
+sudo pacman -S cmake curl gettext libjpeg libpng libxml2 sqlite zlib sdl2 sdl2_mixer sdl2_net sdl2_ttf libgl glu
+
 # Optional:
-sudo pacman -S xz bzip2 libxdg-basedir ode
+sudo pacman -S xz bzip2 libxdg-basedir
 ```
 
 ### Fedora
 ```bash
 sudo dnf install \
-         cmake curl zlib sqlite libjpeg-turbo libpng libxml2 libcurl-devel zlib-devel \
-         sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel mesa-libGLU-devel \
-         SDL SDL_mixer SDL_net SDL_ttf SDL-devel SDL_mixer-devel SDL_net-devel SDL_ttf-devel
+     cmake curl zlib sqlite libjpeg-turbo libpng libxml2 libcurl-devel zlib-devel \
+     sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel mesa-libGLU-devel \
+     SDL2 SDL2_mixer SDL2_net SDL2_ttf SDL2-devel SDL2_mixer-devel SDL2_net-devel SDL2_ttf-devel
 ```
 
 
@@ -53,29 +51,31 @@ sudo dnf install \
 ```bash
 sudo apt install \
     cmake libcurl4 libsqlite3-0 zlib1g libjpeg62-turbo libpng16-16 libxml2 gettext \
-    libsdl1.2debian libsdl-mixer1.2 libsdl-net1.2 libsdl-ttf2.0-0 \
+    libsdl2-2.0-0 libsdl2-mixer-2.0-0 libsdl2-net-2.0-0 libsdl2-ttf-2.0-0 \
+    \
     libcurl4-openssl-dev libsqlite3-dev zlib1g-dev libjpeg-dev \
     libpng-dev libxml2-dev libgl1-mesa-dev \
-libsdl1.2-dev libsdl-mixer1.2-dev libsdl-net1.2-dev libsdl-ttf2.0-dev
+    libsdl2-dev libsdl2-mixer-dev libsdl2-net-dev libsdl2-ttf-dev
 
 # Optional:
-sudo apt install libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev ode libode-dev
+sudo apt install libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev
 ```
 
 
 ### Ubuntu
 ```bash
 sudo apt install \
-        cmake libsqlite3-0 libjpeg62 liblua5.3-0 \
-        zlib1g libpng16-16 libglu1-mesa libcurl4 libxml2 gettext \
-        libsdl1.2debian libsdl-mixer1.2 libsdl-ttf2.0-0 libsdl-net1.2 \
-        libgl1-mesa-dri \
-        libsqlite3-dev libjpeg62-dev liblua5.3-dev \
-        zlib1g-dev libpng-dev libglu1-mesa-dev libcurl4-openssl-dev libxml2-dev \
-        libsdl1.2-dev libsdl-mixer1.2-dev libsdl-ttf2.0-dev libsdl-net1.2-dev \
-        libgl1-mesa-dev
+    cmake libsqlite3-0 libjpeg62 liblua5.3-0 \
+    zlib1g libpng16-16 libglu1-mesa libcurl4 libxml2 gettext \
+    libsdl2-2.0-0 libsdl2-mixer-2.0-0 libsdl2-ttf-2.0-0 libsdl2-net-2.0-0 \
+    libgl1-mesa-dri \
+    \
+    libsqlite3-dev libjpeg62-dev liblua5.3-dev \
+    zlib1g-dev libpng-dev libglu1-mesa-dev libcurl4-openssl-dev libxml2-dev \
+    libsdl2-dev libsdl2-mixer-dev libsdl2-ttf-dev libsdl2-net-dev \
+    libgl1-mesa-dev
 
 # Optional:
-sudo apt install libxdg-basedir1 libxdg-basedir-dev libbz2-1.0 libbz2-dev liblzma5 liblzma-dev ode libode-dev
+sudo apt install libxdg-basedir1 libxdg-basedir-dev libbz2-1.0 libbz2-dev liblzma5 liblzma-dev
 ```
 
