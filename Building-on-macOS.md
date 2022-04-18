@@ -2,9 +2,10 @@
 ```bash
 brew install cmake \
     jpeg libpng gettext curl libxml2 \
-    sdl sdl_mixer sdl_net sdl_ttf
+    sdl2 sdl2_mixer sdl2_net sdl2_ttf
+
 # optional
-brew install bzip2 libxdg-basedir ode lua zlib
+brew install bzip2 libxdg-basedir lua zlib
 ```
 
 ### Clone
