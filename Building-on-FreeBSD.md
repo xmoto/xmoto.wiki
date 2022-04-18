@@ -3,7 +3,7 @@
 ```bash
 doas pkg install \
     cmake curl gettext jpeg png libxml2 sqlite3
-    sdl sdl_mixer sdl_ttf sdl_net mesa-libs libGLU
+    sdl2 sdl2_mixer sdl2_ttf sdl2_net mesa-libs libGLU
 
 # optional
 doas pkg install bzip2 lzma libxdg-basedir ode lua53 # or lua51
