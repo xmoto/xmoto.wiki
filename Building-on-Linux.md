@@ -72,3 +72,25 @@ sudo apt install \
 sudo apt install libxdg-basedir1 libxdg-basedir-dev libbz2-1.0 libbz2-dev liblzma5 liblzma-dev
 ```
 
+
+### Void Linux
+```bash
+sudo xbps-install \
+    cmake \
+    make \
+    bzip2 bzip2-devel \
+    sqlite sqlite-devel \
+    libjpeg-turbo libjpeg-turbo-devel \
+    libpng libpng-devel \
+    lua lua-devel \
+    zlib zlib-devel \
+    curl libcurl-devel \
+    libxml2 libxml2-devel \
+    gettext gettext-devel \
+    libxdg-basedir libxdg-basedir-devel \
+    glu glu-devel \
+    SDL2 SDL2-devel \
+    SDL2_mixer SDL2_mixer-devel \
+    SDL2_net SDL2_net-devel \
+    SDL2_ttf SDL2_ttf-devel
+```
