@@ -39,15 +39,15 @@ cpack -G NSIS # (or ZIP)
 __This section covers cross-compiling xmoto for Windows with [MXE](https://mxe.cc/) from Linux__
 
 _Note: Only 32-bit is covered here; if you want to try building a 64-bit version,
-substitute i686 with x86_64._\
+substitute i686 with x86_64_\
 _Also, static builds are NOT supported! Do not expect it to build_
 
 **Pre-requisites:**
-Install MXE [(guide)](https://mxe.cc/#tutorial)\
-Make sure to have MXE in your PATH
+- [MXE](https://mxe.cc/#tutorial) (Make sure to add it to your PATH)
+- Optional: [Wine](https://www.winehq.org) (only needed if you do not have the Linux version of the game installed)
 
-Before starting the process, make sure to choose the desired target(s).\
-As per MXE's [instructions](https://mxe.cc/#tutorial-3), you can specify `MXE_TARGETS` in MXE's ``settings.mk`` file:
+Before starting the process, make sure to choose the desired MXE build target(s).\
+As per MXE's [instructions](https://mxe.cc/#tutorial-3), you can either specify `MXE_TARGETS` in MXE's ``settings.mk`` file:
 ```make
 MXE_TARGETS := i686-w64-mingw32.shared
 ```
@@ -74,13 +74,17 @@ cd xmoto
 ## 3. Build & install
 ```bash
 mkdir build && cd build
-# NOTE: be sure to specify an install prefix, otherwise
-# everything will be installed # under your MXE's target folder
-i686-w64-mingw32.shared-cmake -DCMAKE_INSTALL_PREFIX=/some/path -DCMAKE_BUILD_TYPE=Release ..
-# Note: If you do not have xmoto installed on your host system,
-# you can use wine to run the game (required to generate xmoto.bin):
-# https://github.com/xmoto/xmoto/blob/42163566f988402bee980bfe55d776652f447ea5/bin/CMakeLists.txt#L8
-# https://github.com/xmoto/xmoto/blob/42163566f988402bee980bfe55d776652f447ea5/.travis/linux-mxe/build.sh#L34
+
+# NOTE: Be sure to specify an install prefix, otherwise
+#       everything will be installed under your MXE's target folder
+# NOTE: If you *do not* have the Linux version of the game installed on the system,
+#       change <packaging method> to "wine". Otherwise you can omit it entirely.
+i686-w64-mingw32.shared-cmake \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_INSTALL_PREFIX=</some/path> 
+    -DXMOTO_PACK=<packaging method> \
+    ..
+
 make -j"$(nproc)"
 make install
 
