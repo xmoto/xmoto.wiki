@@ -2,7 +2,7 @@
 
 ```bash
 doas pkg install \
-    cmake curl gettext jpeg png libxml2 sqlite3 \
+    cmake curl gettext jpeg-turbo png libxml2 sqlite3 \
     sdl2 sdl2_mixer sdl2_ttf sdl2_net mesa-libs libGLU
 
 # optional
