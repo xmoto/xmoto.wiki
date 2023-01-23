@@ -14,7 +14,7 @@ pacman -Syu
 
 # install the tools & dependencies
 pacman -S mingw-w64-i686-{gcc,cmake} make git
-pacman -S mingw-w64-i686-{curl,libpng,openjpeg,zlib,libxml2,sqlite3,SDL2,SDL2_mixer,SDL2_net,SDL2_ttf}
+pacman -S mingw-w64-i686-{curl,libpng,libjpeg-turbo,zlib,libxml2,sqlite3,SDL2,SDL2_mixer,SDL2_net,SDL2_ttf}
 ```
 ## 2. Clone the repo
 ```bash
@@ -58,7 +58,7 @@ make MXE_TARGETS='i686-w64-mingw32.shared' ...
 
 ## 1. Build the required tools and xmoto's dependencies:
 ```bash
-make -j"$(nproc)" cc cmake curl jpeg libpng zlib libxml2 sqlite gettext smpeg2 sdl2 sdl2_mixer sdl2_net sdl2_ttf
+make -j"$(nproc)" cc cmake curl libjpeg-turbo libpng zlib libxml2 sqlite gettext smpeg2 sdl2 sdl2_mixer sdl2_net sdl2_ttf
 # optional: lzma bzip2
 # for building an NSIS installer: nsis 
 ```
