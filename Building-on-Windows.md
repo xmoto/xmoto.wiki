@@ -58,7 +58,7 @@ make MXE_TARGETS='i686-w64-mingw32.shared' ...
 
 ## 1. Build the required tools and xmoto's dependencies:
 ```bash
-make -j"$(nproc)" cc cmake curl libjpeg-turbo libpng zlib libxml2 sqlite gettext smpeg2 sdl2 sdl2_mixer sdl2_net sdl2_ttf
+make -j"$(nproc)" cc cmake curl jpeg libpng zlib libxml2 sqlite gettext smpeg2 sdl2 sdl2_mixer sdl2_net sdl2_ttf
 # optional: lzma bzip2
 # for building an NSIS installer: nsis 
 ```
