@@ -1,7 +1,12 @@
+# Building on macOS
+
+These instructions are for _macOS 11.0 and newer_. Older versions may work, but no support is provided.
+
 ### Install dependencies with [Homebrew](https://brew.sh/)
+
 ```bash
 brew install cmake \
-    jpeg libpng gettext curl libxml2 \
+    libjpeg-turbo libpng gettext curl \
     sdl2 sdl2_mixer sdl2_net sdl2_ttf
 
 # optional
