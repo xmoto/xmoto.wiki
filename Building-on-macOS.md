@@ -26,8 +26,7 @@ mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_MACOS_BUNDLE=ON ..
 make -j$(sysctl -n hw.ncpu)
 
-# Note that you may need to run this as root on recent
-# macOS versions because of .dylib permissions
+# This may fail due to permission issues; if that's the case, try running it as a super-user
 cpack -G DragNDrop
 ```
 
