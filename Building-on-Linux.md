@@ -21,7 +21,7 @@ make install
 
 
 ## Dependencies
-If these appear out of date, please open an [issue](../../issues)
+If these appear out of date, please open an [issue](/xmoto/xmoto/issues)
 
 ### Arch Linux
 ```bash
