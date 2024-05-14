@@ -81,7 +81,7 @@ mkdir build && cd build
 #       change <packaging method> to "wine". Otherwise you can omit it entirely.
 i686-w64-mingw32.shared-cmake \
     -DCMAKE_BUILD_TYPE=Release \
-    -DCMAKE_INSTALL_PREFIX=</some/path> 
+    -DCMAKE_INSTALL_PREFIX=</some/path> \
     -DXMOTO_PACK=<packaging method> \
     ..
 
