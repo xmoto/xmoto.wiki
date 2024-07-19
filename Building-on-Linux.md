@@ -31,17 +31,6 @@ sudo pacman -S cmake curl gettext libjpeg libpng libxml2 sqlite zlib sdl2 sdl2_m
 sudo pacman -S xz bzip2 libxdg-basedir
 ```
 
-### Fedora
-```bash
-sudo dnf install \
-     cmake curl zlib sqlite libjpeg-turbo libpng libxml2 libcurl-devel zlib-devel \
-     sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel mesa-libGLU-devel \
-     SDL2 SDL2_mixer SDL2_net SDL2_ttf SDL2-devel SDL2_mixer-devel SDL2_net-devel SDL2_ttf-devel
-
-# Optional:
-sudo dnf install libxdg-basedir libxdg-basedir-devel bzip2 bzip2-devel xz-libs xz-devel
-```
-
 
 ### Debian
 ```bash
@@ -73,6 +62,30 @@ sudo apt install \
 
 # Optional:
 sudo apt install libxdg-basedir1 libxdg-basedir-dev libbz2-1.0 libbz2-dev liblzma5 liblzma-dev
+```
+
+
+### Fedora
+```bash
+sudo dnf install \
+     cmake curl zlib sqlite libjpeg-turbo libpng libxml2 libcurl-devel zlib-devel \
+     sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel mesa-libGLU-devel \
+     SDL2 SDL2_mixer SDL2_net SDL2_ttf SDL2-devel SDL2_mixer-devel SDL2_net-devel SDL2_ttf-devel
+
+# Optional:
+sudo dnf install libxdg-basedir libxdg-basedir-devel bzip2 bzip2-devel xz-libs xz-devel
+```
+
+
+### AlmaLinux
+```bash
+# Enable the EPEL repository
+sudo dnf install epel-release
+
+sudo dnf install \
+     cmake curl zlib sqlite libjpeg-turbo libpng libxml2 libcurl-devel zlib-devel \
+     sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel mesa-libGLU-devel \
+     SDL2 SDL2_mixer SDL2_net SDL2_ttf SDL2-devel SDL2_mixer-devel SDL2_net-devel SDL2_ttf-devel
 ```
 
 
