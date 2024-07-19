@@ -37,6 +37,9 @@ sudo dnf install \
      cmake curl zlib sqlite libjpeg-turbo libpng libxml2 libcurl-devel zlib-devel \
      sqlite-devel libjpeg-turbo-devel libpng-devel libxml2-devel mesa-libGLU-devel \
      SDL2 SDL2_mixer SDL2_net SDL2_ttf SDL2-devel SDL2_mixer-devel SDL2_net-devel SDL2_ttf-devel
+
+# Optional:
+sudo dnf install libxdg-basedir libxdg-basedir-devel bzip2 bzip2-devel xz-libs xz-devel
 ```
 
 
