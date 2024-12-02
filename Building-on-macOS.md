@@ -5,7 +5,7 @@ These instructions are for _macOS 11.0 and newer_. Older versions may work, but 
 ### Install dependencies with [Homebrew](https://brew.sh/)
 
 ```bash
-brew install cmake \
+brew install cmake pkgconf \
     libjpeg-turbo libpng gettext curl \
     sdl2 sdl2_mixer sdl2_net sdl2_ttf
 
