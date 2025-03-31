@@ -2,7 +2,7 @@
 ```bash
 version="1.0.0"
 git tag -s -a "v${version}" -m "X-Moto ${version}"
-git push "v${version}"
+git push origin tag v"${version}"
 ```
 
 2. Find the tag you just pushed on the tags page:
