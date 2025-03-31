@@ -36,11 +36,11 @@ sudo pacman -S xz bzip2 libxdg-basedir
 ```bash
 sudo apt install \
     cmake libcurl4 libsqlite3-0 zlib1g libjpeg62-turbo libpng16-16 libxml2 gettext \
-    libsdl2-2.0-0 libsdl2-mixer-2.0-0 libsdl2-net-2.0-0 libsdl2-ttf-2.0-0 \
+    libsdl2-2.0-0 libsdl2-mixer-2.0-0 libsdl2-net-2.0-0 libsdl2-ttf-2.0-0 libglu1-mesa \
     \
     libcurl4-openssl-dev libsqlite3-dev zlib1g-dev libjpeg-dev \
-    libpng-dev libxml2-dev libgl1-mesa-dev \
-    libsdl2-dev libsdl2-mixer-dev libsdl2-net-dev libsdl2-ttf-dev
+    libpng-dev libxml2-dev libgl1-mesa-dev libglu1-mesa-dev \
+    libsdl2-dev libsdl2-mixer-dev libsdl2-net-dev libsdl2-ttf-dev 
 
 # Optional:
 sudo apt install libxdg-basedir libxdg-basedir-dev bzip2 libbz2-dev liblzma5 liblzma-dev
