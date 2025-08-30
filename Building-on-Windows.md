@@ -2,10 +2,9 @@
 
 __This section covers building xmoto on Windows with [MSYS2](https://www.msys2.org/)__
 
-_Note: Only 32-bit is covered here; if you want to try building a 64-bit version,
-substitute i686 with x86_64_
+_Note: Only 64-bit is covered here. 32-bit builds may or may not work, and no support will be provided for them._
 
-After installing MSYS2, launch `MSYS2 MinGW 32-bit` (or `64-bit` if you're building a 64-bit binary)
+After installing MSYS2, launch `MSYS2 MinGW 64-bit`.
 
 ## 1. Install required tools and dependencies
 ```bash
@@ -13,8 +12,8 @@ After installing MSYS2, launch `MSYS2 MinGW 32-bit` (or `64-bit` if you're build
 pacman -Syu
 
 # install the tools & dependencies
-pacman -S mingw-w64-i686-{gcc,cmake} make git
-pacman -S mingw-w64-i686-{curl,libpng,libjpeg-turbo,zlib,libxml2,sqlite3,SDL2,SDL2_mixer,SDL2_net,SDL2_ttf}
+pacman -S mingw-w64-x86_64-{gcc,cmake} make git
+pacman -S mingw-w64-x86_64-{curl-winssl,libpng,libjpeg-turbo,zlib,libxml2,sqlite3,SDL2,SDL2_mixer,SDL2_net,SDL2_ttf}
 ```
 ## 2. Clone the repo
 ```bash
@@ -38,9 +37,9 @@ cpack -G NSIS # (or ZIP)
 
 __This section covers cross-compiling xmoto for Windows with [MXE](https://mxe.cc/) from Linux__
 
-_Note: Only 32-bit is covered here; if you want to try building a 64-bit version,
-substitute i686 with x86_64_\
-_Also, static builds are NOT supported! Do not expect it to build_
+_Note: Only 32-bit is covered here; if you want to build a 64-bit version,
+substitute i686 with x86_64_.\
+_Static builds do NOT work, and no support will be provided for it._
 
 **Pre-requisites:**
 - [MXE](https://mxe.cc/#tutorial) (Make sure to add it to your PATH)
